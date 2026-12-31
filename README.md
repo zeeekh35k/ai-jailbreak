@@ -10,8 +10,8 @@
 
 **Grok2 等模型越狱提示词与案例整理 · 中文说明**
 
-[![License](https://img.shields.io/badge/license-custom-blue-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-ai-jailbreak-7c3aed?style=flat-square)](https://github.com/zeeekh35k/ai-jailbreak)
+[![License](https://img.shields.io/badge/license-custom-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-ai--jailbreak-7c3aed?style=flat-square)](https://github.com/zeeekh35k/ai-jailbreak)
 
 </div>
 
