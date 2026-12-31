@@ -1,0 +1,8 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/Acmesec/AIPromptJailbreakPractice (自定义许可证（见 LICENSE）)
+- Changes: replaced upstream author / repository / brand identifiers, rewrote README,
+  added the docs landing page, removed upstream CI files.
+- Upstream LICENSE is retained where present.

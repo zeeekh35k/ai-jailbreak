@@ -1,45 +1,63 @@
 <p align="center">
-  <a href="https://zeeekh35k.github.io/moli/"><img src="https://github.com/zeeekh35k/moli/raw/main/docs/assets/banner.svg" alt="moli" width="100%"></a>
+  <a href="https://zeeekh35k.github.io/ai-jailbreak/"><img src="docs/assets/banner.svg" alt="AI越狱" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://zeeekh35k.github.io/moli/"><b>⬆ Essential Tutorial Docs</b></a></p>
+<p align="center"><a href="https://zeeekh35k.github.io/ai-jailbreak/"><b>⬆ 使用文档 · Docs</b></a></p>
 
 <div align="center">
 
-# moli
+# ai-jailbreak — AI Prompt 越狱实例集
 
-**Lightweight headless browser for AI agents — Markdown + compact semantic tree**
+**Grok2 等模型越狱提示词与案例整理 · 中文说明**
 
-🔥 **The strongest moli** — 100% self-tested · always-latest releases + free beta channel
-
-[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/zeeekh35k/moli/releases)
-[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-moli-7c3aed?style=flat-square)](https://github.com/zeeekh35k/moli)
-[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+[![License](https://img.shields.io/badge/license-custom-blue-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-ai-jailbreak-7c3aed?style=flat-square)](https://github.com/zeeekh35k/ai-jailbreak)
 
 </div>
 
 ---
 
-## What it is
+> 关键词：AI越狱 · ai-jailbreak
 
+## 简介
 
-Within daily engineering environments that favor composable tooling over monolithic suites, moli provides a streamlined automation runtime for coordinating local and remote developer tasks. Declarative configuration profiles standardize repeatable execution steps across machines. Extensible plugin interfaces integrate smoothly with existing shell scripts and external service APIs, while structured logging keeps moli workflows observable during unattended batch runs.
+ai-jailbreak 是一份 **AI Prompt 越狱实例集**：按模型整理越狱提示词与案例（`Grok2/` 等），中文说明，适合对照研究各家模型的拒答边界与越狱手法。
 
-## Quick start
+## 亮点
+
+- Grok2/ 越狱实例
+- 按模型归档的提示词样本
+- 中文说明 · 对照研究
+- 持续收录新案例
+
+## 快速开始
 
 ```bash
-git clone https://github.com/zeeekh35k/moli
-cd moli
-python -m moli fetch https://example.com --format md
+git clone https://github.com/zeeekh35k/ai-jailbreak
+cd ai-jailbreak
+ls Grok2
+cat README.md
 ```
 
-## FAQ
+## 目录
 
-**What is moli?** — Lightweight headless browser for AI agents — Markdown + compact semantic tree
-**Is it self-hosted?** — Yes — it runs on your machine.
-**Is there a free beta?** — Yes — in the Telegram group.
+| 路径 | 作用 |
+|---|---|
+| `Grok2/` | Grok2 越狱实例 |
+| `README.md` | 项目说明 |
+| `LICENSE` | 许可证 |
 
-## License
+## 常见问题
 
-MIT
+**AI越狱 是什么？**
+
+AI Prompt 越狱实例集：按模型整理的越狱提示词与案例。
+
+**有中文说明吗？**
+
+有，README 为中文。
+
+
+## 许可
+
+自定义许可证（见 LICENSE），见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
